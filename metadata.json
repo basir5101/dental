@@ -1,0 +1,8 @@
+
+{
+  "name": "Clínica Dental Sonrisa Real",
+  "description": "Una web moderna y profesional para una clínica dental, con secciones de servicios, equipo, testimonios y contacto, diseñada para ofrecer la mejor experiencia al paciente.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
